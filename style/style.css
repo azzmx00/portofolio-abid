@@ -1,0 +1,180 @@
+html,
+body {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+:root {
+    --brand: rgb(74, 98, 114);
+}
+
+/* Navbar */
+.navbar-brand img {
+    border: 2px solid white;
+}
+
+/* background header */
+header {
+    position: relative;
+    height: 60vh;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+header.header-home {
+    background-image: url("../img/awan.jpg");
+}
+
+header.header-profil {
+    background-image: url("../img/hitam.jpg");
+}
+
+.header-opacity {
+    background-color: var(--brand);
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.header-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.header-background h1 {
+    font-size: 42px;
+    margin: 0 0 10px 0;
+}
+
+.header-background h2 {
+    font-size: 20px;
+    font-weight: normal;
+    margin: 0;
+}
+
+/* section umum */
+.tampilan {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+/* profil */
+#tentangsaya img {
+    height: 220px;
+    width: 220px;
+    object-fit: cover;
+    padding: 2px;
+    border-radius: 50%;
+    border: 2px solid var(--brand);
+    box-shadow: 0 0 15px rgba(0,0,0,0.25);
+}
+
+.biodata {
+    text-align: left;
+    line-height: 1.7;
+}
+
+/* tentang */
+.tentang-item {
+    height: 100%;
+    border-top: 4px solid var(--brand);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+.tentang-item h3 {
+    color: var(--brand);
+}
+
+/* pengalaman */
+.pengalaman-item {
+    border-left: 5px solid var(--brand);
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.pengalaman-item .icon-circle {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    border-radius: 50%;
+    background-color: var(--brand);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.pengalaman-item h3 {
+    margin-top: 0;
+    color: var(--brand);
+}
+
+.pengalaman-item .periode {
+    color: #6c757d;
+    font-size: 14px;
+}
+
+footer {
+    background-color: var(--brand);
+    color: white;
+}
+
+/* Back to top button */
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: var(--brand);
+    color: white;
+    font-size: 20px;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.back-to-top.show {
+    display: flex;
+    opacity: 1;
+}
+
+.back-to-top:hover {
+    background-color: #384d59;
+    color: white;
+}
+
+/* Fade-in animation saat scroll */
+.fade-in {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
